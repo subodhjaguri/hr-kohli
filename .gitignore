@@ -1,0 +1,30 @@
+# dependencies
+node_modules
+.pnp
+.pnp.js
+
+# build output
+.next
+out
+build
+dist
+
+# misc
+.DS_Store
+*.log
+.env*
+
+# IDE / OS
+.vscode
+.idea
+
+# Playwright MCP artifacts (not part of the app)
+.playwright-mcp/
+
+# Local screenshots / dev captures (not part of the app)
+/*.jpg
+/*.jpeg
+/*.png
+!public/**/*.jpg
+!public/**/*.jpeg
+!public/**/*.png
